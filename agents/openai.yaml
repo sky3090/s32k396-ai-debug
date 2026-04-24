@@ -1,0 +1,4 @@
+interface:
+  display_name: "S32K396 AI Debug"
+  short_description: "Automate Ozone and J-Link debug workflows for S32K396 projects."
+  default_prompt: "Use this skill to connect Ozone and J-Link automation to an S32K396 project, capture crash state, and optionally install a project-local ai-debug shortcut."
